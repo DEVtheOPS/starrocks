@@ -1,0 +1,58 @@
+docs/ja/administration/configuration/FE_parameters/log_server_meta.md
+  s_5ad4ca45ad9aa6::t_218b57fe1fa09e 1169-1177
+docs/en/administration/user_privs/ssl_authentication.md
+  s_5ad4ca45ad9aa6::t_a10af001c264d7 93-109
+  s_5ad4ca45ad9aa6::t_afdb65f05b5cbf 32
+docs/zh/administration/user_privs/ssl_authentication.md
+  s_5ad4ca45ad9aa6::t_9414c44158921c 92-108
+  s_5ad4ca45ad9aa6::t_dfdac99c5d6316 31
+fe/fe-core/src/main/java/com/starrocks/mysql/MysqlProto.java
+  s_5ad4ca45ad9aa6::t_b33a82d2a8577f 129-135
+  s_5ad4ca45ad9aa6::t_a47f838ac33158 66
+fe/fe-core/src/main/java/com/starrocks/common/Config.java
+  s_5ad4ca45ad9aa6::t_809877dc8bf0bc 4953-4961
+  s_5ad4ca45ad9aa6::t_6f22a9ed7a30ee 4952
+docs/ja/administration/user_privs/ssl_authentication.md
+  s_5ad4ca45ad9aa6::t_f095fb333906cc 31
+  s_5ad4ca45ad9aa6::t_ee3122a4d01422 92-108
+fe/fe-core/src/main/java/com/starrocks/mysql/ssl/SSLChannelImp.java
+  s_5ad4ca45ad9aa6::t_dd7f0fdb12dc11 23-24,30
+  s_5ad4ca45ad9aa6::t_e2894217493414 63
+  s_5ad4ca45ad9aa6::t_d84e6545faf9f0 442-451
+fe/fe-spi/src/main/java/com/starrocks/authentication/AccessControlContext.java
+  s_5ad4ca45ad9aa6::t_927483295e56e5 19
+  s_5ad4ca45ad9aa6::t_7934654f7db478 71-74
+  s_5ad4ca45ad9aa6::t_d4f74e44711e31 171-178
+fe/fe-core/src/main/java/com/starrocks/mysql/ssl/SSLContextLoader.java
+  s_5ad4ca45ad9aa6::t_d2eac29a61f6ed 27,42-70,75,77,79-81,95,101,103-107,124,126
+fe/fe-core/src/main/java/com/starrocks/mysql/ssl/SSLChannel.java
+  s_5ad4ca45ad9aa6::t_471b136cfeac7c 20,30-35
+fe/fe-core/src/test/java/com/starrocks/mysql/ssl/SSLClientAuthTest.java
+  s_5ad4ca45ad9aa6::t_bd386b3f755a86 1-26,28-33,36-46,49-228,230-235,238-343,393-407
+  s_5ad4ca45ad9aa6::t_87627c70372908 27,34-35
+  s_5ad4ca45ad9aa6::t_b7232138277e7f 47-48
+  s_5ad4ca45ad9aa6::t_5e06762768a1d2 229,236-237
+  s_5ad4ca45ad9aa6::t_2850a2d1ad2dba 344-392
+fe/fe-core/src/main/java/com/starrocks/qe/ConnectContext.java
+  s_5ad4ca45ad9aa6::t_58a4e68074550a 1873
+docs/zh/administration/configuration/FE_parameters/log_server_meta.md
+  s_5ad4ca45ad9aa6::t_5b348cb537d34f 1186-1194
+docs/en/administration/configuration/FE_parameters/log_server_meta.md
+  s_5ad4ca45ad9aa6::t_6f9e5d0dc841f2 1187-1195
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dfab6c190cd411070a3f55cacd42c884c00fb568",
+  "prompts": {},
+  "sessions": {
+    "s_5ad4ca45ad9aa6": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d614b7bb9ffeI75yW8BYOgsAVC",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marc Seiler <digitalfiz@proton.me>"
+    }
+  }
+}
